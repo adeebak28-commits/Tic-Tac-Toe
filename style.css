@@ -1,24 +1,17 @@
 *{
     margin: 0;
     padding: 0;
-    box-sizing: border-box; /*refer copy..content size decreases on applying padding */
+    box-sizing: border-box;
 }
 
 #wrapper
 {
-
     background-color: rgb(150, 150, 230);
     background: radial-gradient(rgb(0, 0, 143),rgb(33, 158, 200));
     height: 100vh;
     width: 100vw;
-    /* width: 100vw; */
     overflow-x: auto;
     overflow-y: auto;
-    
-    /* display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center; */
 }
 .container
 {
@@ -30,8 +23,6 @@
 }
 #wrapper h1
 {
-    /* margin: 20px 0px; */
-    /* font-family:sans-serif; */
     text-align: center;
     margin-bottom: 30px;
     font-size: 3.5rem;
@@ -40,57 +31,30 @@
     text-decoration:underline;
     font-family: "Pacifico";
 }
-
 #bg_box
 {
     background-color: rgb(202, 201, 201);
     width: 500px;
-    
-    /* display: flex;
-    flex-wrap: wrap; */
-    /* margin: 100px; */
     height: 500px;
     width: 500px;
-    /* display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;  */
-    /* margin-left: 300px; */
-    /* align-items: center; */
-    
-    /* width: ; */
-    /* justify-content: center;
-    align-items: center; */
-    /* margin-left: 30px; */
-    /* display: flex;
-    flex-wrap: wrap; */
-    /* height: 500px;
-    width: 800px; */
     border: 2px solid black;
     border-radius: 10%;
-    /* justify-content: center;
-    align-items: center; */
 }
 #boxes
 {
     height: 500px;
     width: 500px;
     padding: 12px;
-    
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     justify-content: space-evenly;
-    /* align-items: stretch; */
-    /* align-items: baseline; */
-    /* justify-content: space-around; */
 }
 .box
 {
     height: 150px;
     width: 150px;
-    /* padding : 10px; */
     font-size: 40px;
     border: 2px solid black;
     border-radius: 20px;
@@ -99,11 +63,6 @@
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-   
-    /* justify-content: space-around; */
-    /* align-items: stretch; */
-    /* align-items: baseline; */
-    
 }
 .box:active
 {
@@ -130,7 +89,6 @@
     align-items: center;
     border: 2px solid black;
     border-radius: 8px;
-    /* text-align: center; */
 }
 #play_again:hover
 {
@@ -138,8 +96,6 @@
     color: white;
     display: flex;
     flex-wrap: wrap;
-    /* font-size: 15px;
-    padding: 5px; */
 }
 #winner_message
 {
@@ -147,12 +103,5 @@
     text-align: center;
     padding: 30px;
     color: wheat;
-    /* text-decoration: overline; */
-    
     font-family:"Rye";
-    /* border: 1px solid black; */
-    /* border-color: black ; */
-    /* outline-color: black; */
-    
-    
 }
